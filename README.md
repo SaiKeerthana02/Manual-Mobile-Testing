@@ -1,6 +1,28 @@
-<<<<<<< HEAD
-﻿# Manual Mobile Testing Portfolio
-=======
-# Manual-Mobile-Testing
-Manual testing portfolio covering Android mobile application testing, test cases, and defect reporting.
->>>>>>> 99ac5fd66fa7378ef7537d614a988c043e585b1e
+# Manual Mobile Testing Portfolio
+
+## Project Overview
+This project focuses on manual testing of Android mobile applications to validate functionality, usability, and compatibility.
+
+## Testing Scope
+- Functional Testing
+- UI Testing
+- Installation Testing
+- Compatibility Testing
+- Regression Testing
+- Network Testing
+
+## Project Documentation
+- Test Plan
+- Test Cases
+- Bug Reports
+- Test Execution Results
+- Screenshots
+
+## Tools
+- Android
+- Jira
+- Microsoft Excel
+- GitHub
+
+## Author
+Sai Keerthana Yarraguntla
