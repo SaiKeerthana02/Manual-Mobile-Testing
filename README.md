@@ -1,0 +1,1 @@
+﻿# Manual Mobile Testing Portfolio
